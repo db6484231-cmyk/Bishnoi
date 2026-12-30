@@ -1,0 +1,6 @@
+{
+  "name": "PulseWave",
+  "description": "Ad-free music streaming and offline audio downloader powered by open artist catalogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

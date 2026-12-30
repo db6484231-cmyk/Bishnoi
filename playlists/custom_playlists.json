@@ -1,0 +1,88 @@
+{
+  "playlists": [
+    {
+      "name": "Playlist 1",
+      "description": "Punjabi & Haryanvi Anthems • 22 tracks",
+      "songs": [
+        { "title": "Thaat", "artist": "Babbar, Refix", "language": "Punjabi" },
+        { "title": "The Beast", "artist": "Cheema Y, Gur Sidhu", "language": "Punjabi" },
+        { "title": "80 Lakh", "artist": "D Naveen, Shiva Choudhary", "language": "Haryanvi" },
+        { "title": "Tough", "artist": "Krish Rao", "language": "Haryanvi" },
+        { "title": "Legacy", "artist": "Vikram Sarkar, Billa Sonipat", "language": "Haryanvi" },
+        { "title": "EX-FILES", "artist": "Baggh-e SMG, BIG KAY S", "language": "Punjabi" },
+        { "title": "Low Fade", "artist": "Karan Aujla, Mxrci", "language": "Punjabi" },
+        { "title": "UNFOLD", "artist": "CHANNA", "language": "Punjabi" },
+        { "title": "Nightout", "artist": "ARSHAD VTR, TARUN VTR", "language": "Punjabi" },
+        { "title": "FORMULA", "artist": "Hammy Muzic, Syphr", "language": "Punjabi" },
+        { "title": "2 Bhai", "artist": "Mohit Ladhotiya, Bhadak Singh", "language": "Haryanvi" },
+        { "title": "Jaguar", "artist": "Sukh-E Muzical Doctorz", "language": "Punjabi" },
+        { "title": "Brotherhood", "artist": "Rav Aulakh", "language": "Punjabi" },
+        { "title": "GODFATHER", "artist": "Sukha, Prodgk", "language": "Punjabi" },
+        { "title": "Warning", "artist": "ADDI KALYAN", "language": "Haryanvi" },
+        { "title": "Knife Brows", "artist": "Dhanda Nyoliwala", "language": "Haryanvi" },
+        { "title": "Zigane", "artist": "Dhanda Nyoliwala, Shevv", "language": "Haryanvi" },
+        { "title": "On The Way", "artist": "Khasa Aala Chahar, KD Desirock", "language": "Haryanvi" },
+        { "title": "Filam", "artist": "Duryodhan Rana, Jaiveer Thakran", "language": "Haryanvi" },
+        { "title": "Rutba", "artist": "The LeKhak", "language": "Haryanvi" },
+        { "title": "Yamraaj", "artist": "The LeKhak, BAD Junkie", "language": "Haryanvi" },
+        { "title": "No Time", "artist": "Vikram Sarkar", "language": "Haryanvi" }
+      ]
+    },
+    {
+      "name": "Playlist 2",
+      "description": "Dhanda Nyoliwala, Karan Aujla, Shubh, Sidhu & AP Dhillon • 23 tracks",
+      "songs": [
+        { "title": "Russian Bandana", "artist": "Dhanda Nyoliwala", "language": "Haryanvi" },
+        { "title": "Not Guilty", "artist": "Dhanda Nyoliwala", "language": "Haryanvi" },
+        { "title": "Tension", "artist": "Dhanda Nyoliwala", "language": "Haryanvi" },
+        { "title": "Wavy", "artist": "Karan Aujla, Jay Trak", "language": "Punjabi" },
+        { "title": "Winning Speech", "artist": "Karan Aujla, Mxrci", "language": "Punjabi" },
+        { "title": "Supreme", "artist": "Shubh", "language": "Punjabi" },
+        { "title": "Cheques", "artist": "Shubh", "language": "Punjabi" },
+        { "title": "Still Rollin", "artist": "Shubh", "language": "Punjabi" },
+        { "title": "Bandana", "artist": "Shubh", "language": "Punjabi" },
+        { "title": "Elevated", "artist": "Shubh", "language": "Punjabi" },
+        { "title": "East Side Flow", "artist": "Sidhu Moose Wala", "language": "Punjabi" },
+        { "title": "Old Money", "artist": "AP Dhillon", "language": "Punjabi" },
+        { "title": "STFU", "artist": "AP Dhillon, Shinda Kahlon", "language": "Punjabi" },
+        { "title": "Insane", "artist": "AP Dhillon, Shinda Kahlon, Gurinder Gill", "language": "Punjabi" },
+        { "title": "Same Beef", "artist": "Bohemia, Sidhu Moose Wala", "language": "Punjabi" },
+        { "title": "Levels", "artist": "Sidhu Moose Wala, Sunny Malton", "language": "Punjabi" },
+        { "title": "Zigane", "artist": "Dhanda Nyoliwala, Shevv", "language": "Haryanvi" },
+        { "title": "Boom Shaka", "artist": "KRSNA, Dhanda Nyoliwala", "language": "Haryanvi" },
+        { "title": "Lalkara", "artist": "Diljit Dosanjh, Intense, Sultaan", "language": "Punjabi" },
+        { "title": "The Beast", "artist": "Cheema Y, Gur Sidhu", "language": "Punjabi" },
+        { "title": "Brown Munde", "artist": "AP Dhillon, Gminxr, Gurinder Gill", "language": "Punjabi" },
+        { "title": "Ashke", "artist": "Karan Aujla", "language": "Punjabi" },
+        { "title": "Straight Up", "artist": "Karan Aujla", "language": "Punjabi" }
+      ]
+    },
+    {
+      "name": "Playlist 3",
+      "description": "Masoom Sharma & Amit Saini Rohtakiya Haryanvi Hits • 21 tracks",
+      "songs": [
+        { "title": "Takkar", "artist": "Masoom Sharma, Ashu Twinkle", "language": "Haryanvi" },
+        { "title": "Raat Ke Shikari", "artist": "Masoom Sharma, Sweta Chauhan", "language": "Haryanvi" },
+        { "title": "Chambal K Dakku", "artist": "Masoom Sharma, Rahul Muana", "language": "Haryanvi" },
+        { "title": "Warning", "artist": "Masoom Sharma, Swara Verma", "language": "Haryanvi" },
+        { "title": "Arbi Ghode", "artist": "Masoom Sharma, Jaivir Rathee", "language": "Haryanvi" },
+        { "title": "Kaali Gaadi", "artist": "Amit Saini Rohtakiya", "language": "Haryanvi" },
+        { "title": "Lofar", "artist": "Masoom Sharma, Swara Verma", "language": "Haryanvi" },
+        { "title": "Ramayan Ka Saar", "artist": "Masoom Sharma", "language": "Haryanvi" },
+        { "title": "4 5 Pistol", "artist": "Masoom Sharma, Swara Verma", "language": "Haryanvi" },
+        { "title": "Dhara 302", "artist": "Amit Saini Rohtakiya", "language": "Haryanvi" },
+        { "title": "Rohtak 3", "artist": "Amit Saini Rohtakiya", "language": "Haryanvi" },
+        { "title": "Khokhe", "artist": "Amit Saini Rohtakiya", "language": "Haryanvi" },
+        { "title": "Yaha Ke Bahubali", "artist": "Masoom Sharma, Pinna Music", "language": "Haryanvi" },
+        { "title": "12 Bande", "artist": "Masoom Sharma, Bintu Pabra", "language": "Haryanvi" },
+        { "title": "Ghode 3", "artist": "Masoom Sharma, Girik Aman", "language": "Haryanvi" },
+        { "title": "PITTAL", "artist": "PS Polist", "language": "Haryanvi" },
+        { "title": "Yaari", "artist": "Masoom Sharma, Rohit Lamba", "language": "Haryanvi" },
+        { "title": "Shikari", "artist": "Masoom Sharma, Ashu Twinkle", "language": "Haryanvi" },
+        { "title": "2 Ghode", "artist": "Masoom Sharma, Kp Kundu", "language": "Haryanvi" },
+        { "title": "Kalam Tod Di", "artist": "Masoom Sharma, Khushi Verma", "language": "Haryanvi" },
+        { "title": "Bau Ji", "artist": "Mohit Ladhotiya", "language": "Haryanvi" }
+      ]
+    }
+  ]
+}
